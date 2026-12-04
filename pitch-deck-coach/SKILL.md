@@ -300,6 +300,21 @@ When critiquing the vision line itself, check that it is:
 
 For worked examples of strong and weak vision lines, see `references/vision.md`.
 
+### Feedback email
+
+Use this section whenever the deck feedback is written to be sent to the founder: an email, a doc, or a message. A critique given in the chat reply itself is not a feedback email.
+
+1. **Run critique mode first.** Before drafting, run the full first review pass: the one-line takeaway, the vision check, and the title-only narrative. Steps 2 to 6 of critique mode still apply. An email is never a reason to skip any of it.
+2. **Include every part, in this order:**
+   1. **Deck type.** Say who the deck is for and the question it has to answer. Say plainly whether it is for emailing or for pitching live, and whether it is too crowded for that use.
+   2. **One-line takeaway.** What a reader remembers after one read.
+   3. **Title-only read.** List the slide titles in order, then say whether they tell the story on their own. Name the titles that are labels or need decoding, and say where the story order breaks.
+   4. **Vision check.** Where the vision is, whether it is buried, or that it is missing.
+   5. **The biggest changes**, most important first. Red flags go at the top of this list.
+   6. **Slide-by-slide notes**, including the cover and the closing slide. Claims the founder needs to confirm and suggested rewrites go here.
+3. **Run the whole email through the `humanizer` skill.** The pass is structural-only for a language other than English (see the "Language" section above). Leave slide titles and quoted deck text word for word. The "Cleaned up" line and the review reminder go in the chat reply, not inside the email.
+4. **Check before finishing.** Run the quick checklist. If the email is missing a part, or misses a problem the checklist catches in the deck, fix the draft.
+
 ### Plan mode
 
 When the founder asks you to plan a deck from scratch:
@@ -426,5 +441,6 @@ Run every deck (or any slide produced by this skill) through this before calling
 - For live decks: is one founder presenting the whole thing, not swapping slide by slide?
 - Is the ask slide present (if the audience is investors or a program) and specific?
 - Did you run every drafted or rewritten slide through the humanizer pass (full for English, structural-only for other languages) and name, in one line, the tells you fixed?
+- For a feedback email (an email, a doc, or a message sent to the founder): are all six parts there, in order? The deck type, the one-line takeaway, the title-only read, the vision check, the biggest changes, and slide-by-slide notes covering the cover and the closing slide.
 
 If the answer is no to any of these, revise before the deck goes out.

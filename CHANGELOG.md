@@ -14,6 +14,13 @@ The `humanizer` skill keeps its own version, now under `metadata.version` in fro
 
 ## [Unreleased]
 
+## [0.24.0] - 2026-12-04
+
+### Added
+
+- **The pitch deck coach has rules for feedback emails.** `pitch-deck-coach/SKILL.md` has a new "Feedback email" section, right after "Critique mode". It applies whenever deck feedback is written to be sent to the founder (an email, a doc, or a message). The coach runs the full critique first, so the one-line takeaway, the vision check, and the title-only read are never skipped. Every feedback email then has six parts in a fixed order: the deck type (who it is for, the question it has to answer, emailing or pitching live, and whether it is too crowded), the one-line takeaway, the title-only read with the slide titles listed, the vision check, the biggest changes with red flags first, and slide-by-slide notes that include the cover and the closing slide. Claims to confirm and suggested rewrites go in the slide-by-slide notes. The whole email goes through the humanizer, which leaves slide titles and quoted deck text word for word. The "Cleaned up" line and the review reminder stay in the chat reply, not in the email. A critique given in the chat reply itself is not a feedback email. Before finishing, the coach runs the quick checklist on the draft.
+- **The quick checklist checks feedback emails.** One new item asks whether a feedback email has all six parts in order.
+
 ## [0.23.0] - 2026-11-19
 
 ### Added
