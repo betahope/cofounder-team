@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-# High-frequency AI vocabulary, kept in sync with the humanizer skill's
+# High-frequency AI vocabulary, based on current and past versions of the humanizer skill's
 # references/upstream-patterns.md (the sales-language and overused-word lists).
 # Single words are matched on word boundaries; phrases are matched as substrings.
 AI_WORDS = [

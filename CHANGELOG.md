@@ -14,6 +14,15 @@ The `humanizer` skill keeps its own version, now under `metadata.version` in fro
 
 ## [Unreleased]
 
+## [0.25.0] - 2026-12-15
+
+### Changed
+
+- **Humanizer catalog updated to upstream 5.0.0** (from 4.0.0). `humanizer/references/upstream-patterns.md` now carries blader/humanizer 5.0.0. The 26 patterns keep their numbers and names. The humanizer is gentler: it copies direct quotes exactly, and leaves more jokes, slang, and informal writing alone.
+- **No em or en dashes is now our own rule.** Upstream 5.0.0 lets a deliberate dash stay. The bundle still removes them, and `humanizer/SKILL.md` and the catalog's header (written by `sync-humanizer`) now say our rule wins. New exceptions: direct quotes, names, titles of existing works, and number ranges such as 20–25 °C. Code and a writer's own sample that uses dashes were already exempt.
+- **`humanizer/SKILL.md` matches the new catalog.** It points to the "What to protect" and "Voice" sections (the "When not to act" section is gone), and describes the patterns as 5.0.0 lays them out. Staging patterns still get fixed on one sighting, but not when the writer clearly meant them, and informal writing gets more slack.
+- **Credits in `README.md`.** Updated Charles Hope's figure to 30+ startup programs and VC firms globally, including Techstars and a16z speedrun (was 20+). Docs only, no skill behavior change.
+
 ## [0.24.0] - 2026-12-04
 
 ### Added

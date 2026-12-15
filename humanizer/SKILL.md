@@ -39,17 +39,18 @@ The pattern catalog is not ours. It comes from
 [blader/humanizer](https://github.com/blader/humanizer), MIT licensed, and is vendored
 here unchanged so it stays current without anyone re-typing it.
 
-- **This file**: the workflow, the language rule, output sizing, and the voice guidance.
+- **This file**: the workflow, the language rule, output sizing, the voice guidance, and
+  our stricter rules on facts and dashes.
 - `references/upstream-patterns.md`: the full pattern catalog, straight from upstream.
-  Every pattern has a words-to-watch list, the underlying problem, a before/after
-  example, and notes on what *not* to flag.
+  Each pattern says what to look for, how to fix it, and when to leave it alone. Most
+  have a before/after example.
 - `references/voice-calibration.md`: how to match a user's writing sample.
 - `references/example.md`: a long-form before/after at full-essay scale.
 
 **Read `references/upstream-patterns.md` on every real humanizing pass.** It is the
 authority on which patterns exist and how to fix each one. This file is the authority
-on workflow, output length, language scope, voice, and facts. Where the two disagree,
-this file wins.
+on workflow, output length, language scope, voice, facts, and dashes. Where the two
+disagree, this file wins.
 
 The patterns group into six families: staging (signalling importance instead of
 stating a fact), rhythm by rule (triads and dashes everywhere), inflation and borrowed
@@ -62,8 +63,8 @@ drift out of sync with the first.
 
 The patterns split into two groups:
 
-- **Lexical patterns** are English-specific: the words-to-watch lists, copula avoidance
-  ("serves as" for "is"), promotional vocabulary, and every pattern that
+- **Lexical patterns** are English-specific: the words and phrases to watch for, copula
+  avoidance ("serves as" for "is"), promotional vocabulary, and every pattern that
   names English words or English idiom. They do not transfer. Do not translate them, and
   do not invent equivalents in other languages.
 - **Structural patterns** are language-independent: forced triplets, negative
@@ -87,8 +88,8 @@ that destroys the writer's voice.
 1. **Read** the input carefully. Note the intended register (casual, formal, technical)
    and the length category (snippet, paragraph, essay). These drive how hard you lean on
    each step.
-2. **Scan** against `references/upstream-patterns.md`. Check the "When not to act"
-   section there too, so you don't strip out real writing.
+2. **Scan** against `references/upstream-patterns.md`. Check the "What to protect" and
+   "Voice" sections there too, so you don't strip out real writing.
 3. **Rewrite** to remove the patterns while preserving meaning, register, and voice.
 4. **Self-audit.** Re-read your draft and silently ask what still reads as AI-generated.
    Note any remaining tells internally, then revise to fix them. Do this as internal
@@ -104,21 +105,28 @@ there. This rule overrides the catalog wherever it says to add a specific detail
 its before/after examples that add facts show the pattern fix, not permission to add
 facts.
 
-**Follow the catalog's strength order.** The catalog ranks its patterns strongest
-first. The staging patterns at the top (such as "not X but Y" and one-line closers) are
-worth fixing on one sighting. A pattern the catalog marks *weak alone* needs other tells
-in the same passage before you act. Everything in between is a density tell: humans use
-triplets, hedges, and bold text too, and what marks AI writing is how often, and how
-uniformly. One "crucial" is a word, five is a pattern. When in doubt, judge the count
-against the length of the piece and the register a human would use in the same context.
+**Check staging first, then judge by density.** The catalog puts its staging patterns
+(such as "not X but Y" and one-line closers) first. One clear case is enough to fix,
+unless it is deliberate: a real correction, a contrast where both halves tell the reader
+something, or a rhythm the writer chose. In chats, comments, and other informal writing,
+hold back as the catalog's "Voice" section says. A pattern the catalog marks *weak alone*
+needs other tells in the same passage before you act. Everything else is a density tell:
+humans use triplets, hedges, and bold text too, and what marks AI writing is how often,
+and how uniformly. One "crucial" is a word, five is a pattern. When in doubt, judge the
+count against the length of the piece and the register a human would use in the same
+context.
 
-Three things are always worth fixing, even once, wherever the catalog ranks them:
+Outside direct quotations, three things are always worth fixing, even once:
 
-- **Em and en dashes.** The catalog's rule is absolute and this bundle follows it: the
-  final text contains no em dashes and no en dashes. Replace each one with a comma, a
-  period, a colon, or parentheses, or rewrite the sentence. Check for spaced dashes and
-  double hyphens too. The only exception is a writer's own sample that uses them, in
-  which case match the sample's rate.
+- **Em and en dashes.** This is our own rule, and it is stricter than the catalog, which
+  lets a deliberate dash stay. The final text contains no em dashes and no en dashes.
+  Replace each one with a comma, a period, a colon, or parentheses, or rewrite the
+  sentence. Check for spaced dashes and double hyphens too. Leave a dash alone only in:
+  - direct quotations, names, and titles of existing works, which are copied exactly (a
+    headline or heading you are editing is not exempt)
+  - number ranges and set notation, such as 20–25 °C or pp. 12–18
+  - code, commands, paths, and URLs
+  - text matched to a writer's own sample that uses dashes, at the sample's rate
 - **Vague or fabricated attributions**, such as "experts believe" with no named source.
 - **Chatbot leakage**, such as "I hope this helps" or "Great question!".
 

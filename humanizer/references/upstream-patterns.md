@@ -12,9 +12,10 @@ upstream publishes a new version. Hand edits are lost on the next sync.
 
 **Which file wins.** This file is the authority on *which* AI writing patterns
 exist and how to fix each one. Where it disagrees with the cofounder-team
-`SKILL.md` on workflow, output length, language scope, voice, or facts,
+`SKILL.md` on workflow, output length, language scope, voice, facts, or dashes,
 `SKILL.md` wins. In particular, never add a fact the source does not contain,
-even where this file says to add a specific detail.
+even where this file says to add a specific detail, and follow the stricter dash
+rule in `SKILL.md`, even where this file lets a deliberate dash stay.
 
 ---
 

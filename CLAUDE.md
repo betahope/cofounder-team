@@ -124,7 +124,7 @@ Rules:
 - **Never hand-edit `humanizer/references/upstream-patterns.md`.** It is generated. Any
   edit is lost on the next sync.
 - **`humanizer/SKILL.md` is our layer only**: workflow, output sizing, the non-English
-  rule, and the voice guidance. It must not restate the pattern list. Upstream renumbers
+  rule, the voice guidance, and our stricter rules on facts and dashes. It must not restate the pattern list. Upstream renumbers
   and renames patterns between releases, so any second list here would drift, and so
   would any prose that cites a pattern by number. Do not reintroduce pattern numbers into
   `SKILL.md`, the shared snippets, or the hook comments.
