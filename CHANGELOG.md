@@ -14,6 +14,12 @@ The `humanizer` skill keeps its own version, now under `metadata.version` in fro
 
 ## [Unreleased]
 
+## [0.25.1] - 2026-12-22
+
+### Changed
+
+- **Humanizer catalog updated to upstream 5.0.2** (from 5.0.0). `humanizer/references/upstream-patterns.md` now carries blader/humanizer 5.0.2. The wording is clearer, and about half of the before/after examples were rewritten to be more realistic. The 26 patterns keep their numbers and names, and the words and phrases to watch for are the same. Our own rules in `humanizer/SKILL.md` are unchanged.
+
 ## [0.25.0] - 2026-12-15
 
 ### Changed
